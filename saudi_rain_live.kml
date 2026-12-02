@@ -2,38 +2,28 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>مطر السعودية - تحديث تلقائي</name>
-    <description>آخر تحديث: 2026-12-02 02:43+03:00 (الرياض)</description>
+    <description>آخر تحديث: 2026-12-03 00:26+03:00 (الرياض)</description>
     <Style id="heavy"><IconStyle><color>ff0000ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="moderate"><IconStyle><color>ff0099ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="light"><IconStyle><color>ff00e0ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="none"><IconStyle><color>ff50b000</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Folder>
-      <name>خفيف 1-4 ملم/ساعة</name>
-      <Placemark>
-        <name>مكة المكرمة - خفيف</name>
-        <description>أمطار خفيفة محتملة
-أعلى شدة: 1.6 ملم/ساعة (الذروة 13:00)
-مجموع 24 ساعة: 4.7 ملم
-
-الساعات الممطرة:
-12-02 07:00  &lt;-  0.5 ملم
-12-02 08:00  &lt;-  0.8 ملم
-12-02 09:00  &lt;-  0.6 ملم
-12-02 10:00  &lt;-  0.2 ملم
-12-02 11:00  &lt;-  0.3 ملم
-12-02 12:00  &lt;-  0.5 ملم
-12-02 13:00  &lt;-  1.6 ملم
-12-02 14:00  &lt;-  0.2 ملم
-
-المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
-        <styleUrl>#light</styleUrl>
-        <Point><coordinates>39.8579,21.3891,0</coordinates></Point>
-      </Placemark>
-    </Folder>
-    <Folder>
       <name>لا مطر متوقع</name>
       <Placemark>
         <name>الرياض - لا مطر</name>
+        <description>لا مطر متوقع خلال 24 ساعة
+أعلى شدة: 0.2 ملم/ساعة (الذروة 03:00)
+مجموع 24 ساعة: 0.2 ملم
+
+الساعات الممطرة:
+12-03 03:00  &lt;-  0.2 ملم
+
+المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
+        <styleUrl>#none</styleUrl>
+        <Point><coordinates>46.6753,24.7136,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>جدة - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
 أعلى شدة: 0.0 ملم/ساعة (الذروة -)
 مجموع 24 ساعة: 0.0 ملم
@@ -43,23 +33,23 @@
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
-        <Point><coordinates>46.6753,24.7136,0</coordinates></Point>
+        <Point><coordinates>39.1925,21.4858,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>جدة - لا مطر</name>
+        <name>مكة المكرمة - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.4 ملم/ساعة (الذروة 04:00)
-مجموع 24 ساعة: 0.7 ملم
+أعلى شدة: 0.3 ملم/ساعة (الذروة 01:00)
+مجموع 24 ساعة: 1.1 ملم
 
 الساعات الممطرة:
-12-02 04:00  &lt;-  0.4 ملم
-12-02 05:00  &lt;-  0.1 ملم
-12-02 06:00  &lt;-  0.1 ملم
-12-02 07:00  &lt;-  0.1 ملم
+12-03 00:00  &lt;-  0.2 ملم
+12-03 01:00  &lt;-  0.3 ملم
+12-03 02:00  &lt;-  0.3 ملم
+12-03 03:00  &lt;-  0.3 ملم
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
-        <Point><coordinates>39.1925,21.4858,0</coordinates></Point>
+        <Point><coordinates>39.8579,21.3891,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>المدينة المنورة - لا مطر</name>
@@ -77,11 +67,11 @@
       <Placemark>
         <name>الدمام - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.1 ملم/ساعة (الذروة 19:00)
-مجموع 24 ساعة: 0.1 ملم
+أعلى شدة: 0.0 ملم/ساعة (الذروة -)
+مجموع 24 ساعة: 0.0 ملم
 
 الساعات الممطرة:
-12-02 19:00  &lt;-  0.1 ملم
+لا ساعات ممطرة خلال 24 ساعة
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
@@ -168,13 +158,11 @@
       <Placemark>
         <name>الطائف - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.1 ملم/ساعة (الذروة 12:00)
-مجموع 24 ساعة: 0.3 ملم
+أعلى شدة: 0.1 ملم/ساعة (الذروة 03:00)
+مجموع 24 ساعة: 0.1 ملم
 
 الساعات الممطرة:
-12-02 12:00  &lt;-  0.1 ملم
-12-02 13:00  &lt;-  0.1 ملم
-12-02 14:00  &lt;-  0.1 ملم
+12-03 03:00  &lt;-  0.1 ملم
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
@@ -183,16 +171,11 @@
       <Placemark>
         <name>الباحة - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.4 ملم/ساعة (الذروة 16:00)
-مجموع 24 ساعة: 1.2 ملم
+أعلى شدة: 0.0 ملم/ساعة (الذروة -)
+مجموع 24 ساعة: 0.0 ملم
 
 الساعات الممطرة:
-12-02 13:00  &lt;-  0.1 ملم
-12-02 15:00  &lt;-  0.1 ملم
-12-02 16:00  &lt;-  0.4 ملم
-12-02 17:00  &lt;-  0.3 ملم
-12-02 18:00  &lt;-  0.2 ملم
-12-02 19:00  &lt;-  0.1 ملم
+لا ساعات ممطرة خلال 24 ساعة
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>

@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>مطر السعودية - تحديث تلقائي</name>
-    <description>آخر تحديث: 2026-12-05 14:46+03:00 (الرياض)</description>
+    <description>آخر تحديث: 2026-12-05 23:21+03:00 (الرياض)</description>
     <Style id="heavy"><IconStyle><color>ff0000ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="moderate"><IconStyle><color>ff0099ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="light"><IconStyle><color>ff00e0ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
@@ -168,14 +168,15 @@
       <Placemark>
         <name>الباحة - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.1 ملم/ساعة (الذروة 14:00)
-مجموع 24 ساعة: 0.4 ملم
+أعلى شدة: 0.4 ملم/ساعة (الذروة 16:00)
+مجموع 24 ساعة: 0.9 ملم
 
 الساعات الممطرة:
-12-05 14:00  &lt;-  0.1 ملم
-12-05 15:00  &lt;-  0.1 ملم
-12-05 16:00  &lt;-  0.1 ملم
 12-06 13:00  &lt;-  0.1 ملم
+12-06 14:00  &lt;-  0.1 ملم
+12-06 15:00  &lt;-  0.2 ملم
+12-06 16:00  &lt;-  0.4 ملم
+12-06 17:00  &lt;-  0.1 ملم
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
@@ -184,12 +185,11 @@
       <Placemark>
         <name>أبها - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.1 ملم/ساعة (الذروة 15:00)
-مجموع 24 ساعة: 0.2 ملم
+أعلى شدة: 0.0 ملم/ساعة (الذروة -)
+مجموع 24 ساعة: 0.0 ملم
 
 الساعات الممطرة:
-12-05 15:00  &lt;-  0.1 ملم
-12-05 16:00  &lt;-  0.1 ملم
+لا ساعات ممطرة خلال 24 ساعة
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>

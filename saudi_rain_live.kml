@@ -2,50 +2,21 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>مطر السعودية - تحديث تلقائي</name>
-    <description>آخر تحديث: 2026-12-07 16:06+03:00 (الرياض)</description>
+    <description>آخر تحديث: 2026-12-08 05:56+03:00 (الرياض)</description>
     <Style id="heavy"><IconStyle><color>ff0000ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="moderate"><IconStyle><color>ff0099ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="light"><IconStyle><color>ff00e0ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="none"><IconStyle><color>ff50b000</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Folder>
-      <name>خفيف 1-4 ملم/ساعة</name>
-      <Placemark>
-        <name>الدمام - خفيف</name>
-        <description>أمطار خفيفة محتملة
-أعلى شدة: 1.4 ملم/ساعة (الذروة 23:00)
-مجموع 24 ساعة: 6.8 ملم
-
-الساعات الممطرة:
-12-07 21:00  &lt;-  0.7 ملم
-12-07 22:00  &lt;-  1.1 ملم
-12-07 23:00  &lt;-  1.4 ملم
-12-08 00:00  &lt;-  1.2 ملم
-12-08 01:00  &lt;-  0.4 ملم
-12-08 02:00  &lt;-  0.4 ملم
-12-08 03:00  &lt;-  0.3 ملم
-12-08 04:00  &lt;-  0.3 ملم
-12-08 05:00  &lt;-  0.1 ملم
-12-08 06:00  &lt;-  0.1 ملم
-12-08 09:00  &lt;-  0.1 ملم
-12-08 10:00  &lt;-  0.1 ملم
-12-08 11:00  &lt;-  0.1 ملم
-12-08 14:00  &lt;-  0.5 ملم
-
-المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
-        <styleUrl>#light</styleUrl>
-        <Point><coordinates>50.0888,26.4207,0</coordinates></Point>
-      </Placemark>
-    </Folder>
-    <Folder>
       <name>لا مطر متوقع</name>
       <Placemark>
         <name>الرياض - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.1 ملم/ساعة (الذروة 15:00)
+أعلى شدة: 0.1 ملم/ساعة (الذروة 11:00)
 مجموع 24 ساعة: 0.1 ملم
 
 الساعات الممطرة:
-12-08 15:00  &lt;-  0.1 ملم
+12-08 11:00  &lt;-  0.1 ملم
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
@@ -89,6 +60,22 @@
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
         <Point><coordinates>39.6024,24.4672,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>الدمام - لا مطر</name>
+        <description>لا مطر متوقع خلال 24 ساعة
+أعلى شدة: 0.1 ملم/ساعة (الذروة 07:00)
+مجموع 24 ساعة: 0.4 ملم
+
+الساعات الممطرة:
+12-08 07:00  &lt;-  0.1 ملم
+12-08 10:00  &lt;-  0.1 ملم
+12-08 11:00  &lt;-  0.1 ملم
+12-09 01:00  &lt;-  0.1 ملم
+
+المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
+        <styleUrl>#none</styleUrl>
+        <Point><coordinates>50.0888,26.4207,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>الأحساء - لا مطر</name>
@@ -184,11 +171,14 @@
       <Placemark>
         <name>الباحة - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.1 ملم/ساعة (الذروة 15:00)
-مجموع 24 ساعة: 0.1 ملم
+أعلى شدة: 0.3 ملم/ساعة (الذروة 16:00)
+مجموع 24 ساعة: 0.8 ملم
 
 الساعات الممطرة:
-12-08 15:00  &lt;-  0.1 ملم
+12-08 15:00  &lt;-  0.2 ملم
+12-08 16:00  &lt;-  0.3 ملم
+12-08 17:00  &lt;-  0.2 ملم
+12-08 18:00  &lt;-  0.1 ملم
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
@@ -197,12 +187,11 @@
       <Placemark>
         <name>أبها - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.2 ملم/ساعة (الذروة 16:00)
-مجموع 24 ساعة: 0.3 ملم
+أعلى شدة: 0.0 ملم/ساعة (الذروة -)
+مجموع 24 ساعة: 0.0 ملم
 
 الساعات الممطرة:
-12-07 16:00  &lt;-  0.2 ملم
-12-07 17:00  &lt;-  0.1 ملم
+لا ساعات ممطرة خلال 24 ساعة
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>
@@ -211,11 +200,13 @@
       <Placemark>
         <name>جازان - لا مطر</name>
         <description>لا مطر متوقع خلال 24 ساعة
-أعلى شدة: 0.0 ملم/ساعة (الذروة -)
-مجموع 24 ساعة: 0.0 ملم
+أعلى شدة: 0.3 ملم/ساعة (الذروة 01:00)
+مجموع 24 ساعة: 0.5 ملم
 
 الساعات الممطرة:
-لا ساعات ممطرة خلال 24 ساعة
+12-09 00:00  &lt;-  0.1 ملم
+12-09 01:00  &lt;-  0.3 ملم
+12-09 02:00  &lt;-  0.1 ملم
 
 المصدر: نموذج توقع آلي (Open-Meteo)، وليس إنذارا رسميا. للإنذارات الرسمية: تطبيق أنواء. الطوارئ 911 - الدفاع المدني 998.</description>
         <styleUrl>#none</styleUrl>

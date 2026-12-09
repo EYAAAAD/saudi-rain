@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>مطر السعودية - تحديث تلقائي</name>
-    <description>آخر تحديث: 2026-12-09 04:16+03:00 (الرياض)</description>
+    <description>آخر تحديث: 2026-12-09 17:42+03:00 (الرياض)</description>
     <Style id="heavy"><IconStyle><color>ff0000ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="moderate"><IconStyle><color>ff0099ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
     <Style id="light"><IconStyle><color>ff00e0ff</color><scale>1.3</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rainy.png</href></Icon></IconStyle></Style>
